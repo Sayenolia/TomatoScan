@@ -1,14 +1,12 @@
 //
-//  SRCTomatoApp.swift
-//  SRCTomato
-//
-//  Created by Bestnet Greensoft on 12.05.2026.
+//  TomatoScanApp.swift
+//  TomatoScan
 //
 
 import SwiftUI
 
 @main
-struct SRCTomatoApp: App {
+struct TomatoScanApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

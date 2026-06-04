@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		5CE7466E2FB327D900A94EB2 /* SRCTomato.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SRCTomato.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CE7466E2FB327D900A94EB2 /* TomatoScan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TomatoScan.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		5CE746702FB327D900A94EB2 /* SRCTomato */ = {
+		5CE746702FB327D900A94EB2 /* TomatoScan */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SRCTomato;
+			path = TomatoScan;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		5CE746652FB327D900A94EB2 = {
 			isa = PBXGroup;
 			children = (
-				5CE746702FB327D900A94EB2 /* SRCTomato */,
+				5CE746702FB327D900A94EB2 /* TomatoScan */,
 				5CE7466F2FB327D900A94EB2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		5CE7466F2FB327D900A94EB2 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5CE7466E2FB327D900A94EB2 /* SRCTomato.app */,
+				5CE7466E2FB327D900A94EB2 /* TomatoScan.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5CE7466D2FB327D900A94EB2 /* SRCTomato */ = {
+		5CE7466D2FB327D900A94EB2 /* TomatoScan */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5CE746792FB327DB00A94EB2 /* Build configuration list for PBXNativeTarget "SRCTomato" */;
+			buildConfigurationList = 5CE746792FB327DB00A94EB2 /* Build configuration list for PBXNativeTarget "TomatoScan" */;
 			buildPhases = (
 				5CE7466A2FB327D900A94EB2 /* Sources */,
 				5CE7466B2FB327D900A94EB2 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				5CE746702FB327D900A94EB2 /* SRCTomato */,
+				5CE746702FB327D900A94EB2 /* TomatoScan */,
 			);
-			name = SRCTomato;
+			name = TomatoScan;
 			packageProductDependencies = (
 			);
-			productName = SRCTomato;
-			productReference = 5CE7466E2FB327D900A94EB2 /* SRCTomato.app */;
+			productName = TomatoScan;
+			productReference = 5CE7466E2FB327D900A94EB2 /* TomatoScan.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5CE746692FB327D900A94EB2 /* Build configuration list for PBXProject "SRCTomato" */;
+			buildConfigurationList = 5CE746692FB327D900A94EB2 /* Build configuration list for PBXProject "TomatoScan" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5CE7466D2FB327D900A94EB2 /* SRCTomato */,
+				5CE7466D2FB327D900A94EB2 /* TomatoScan */,
 			);
 		};
 /* End PBXProject section */
@@ -267,7 +267,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ayse.srctomato123;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ayse.tomatoscan;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -302,7 +302,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ayse.srctomato123;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ayse.tomatoscan;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -317,7 +317,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5CE746692FB327D900A94EB2 /* Build configuration list for PBXProject "SRCTomato" */ = {
+		5CE746692FB327D900A94EB2 /* Build configuration list for PBXProject "TomatoScan" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CE746772FB327DB00A94EB2 /* Debug */,
@@ -326,7 +326,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5CE746792FB327DB00A94EB2 /* Build configuration list for PBXNativeTarget "SRCTomato" */ = {
+		5CE746792FB327DB00A94EB2 /* Build configuration list for PBXNativeTarget "TomatoScan" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CE7467A2FB327DB00A94EB2 /* Debug */,
